@@ -37,10 +37,10 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.7",
+    "@biomejs/biome": "^2.6.9",
     "@cloudflare/vite-plugin": "2.0.0-beta.v.17",
     "@cloudflare/vitest-plugin": "1.8.2",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "cf": "1.0.0-beta.32",
     "license-checker-rseidelsohn": "^5.0.1",
     "typescript": "^7.0.2",
