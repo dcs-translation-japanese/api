@@ -27,11 +27,11 @@
     "generate-licenses": "node -e \"const fs=require('node:fs'); fs.rmSync('THIRD-PARTY-NOTICES/files',{ recursive:true, force:true }); fs.mkdirSync('THIRD-PARTY-NOTICES/files',{ recursive:true });\" && license-checker-rseidelsohn --markdown --production --excludePrivatePackages --out THIRD-PARTY-NOTICES/THIRD-PARTY-NOTICES.md --files THIRD-PARTY-NOTICES/files"
   },
   "dependencies": {
-    "@hono/swagger-ui": "^0.6.2",
-    "@hono/zod-openapi": "^1.6.3",
+    "@hono/swagger-ui": "^0.6.3",
+    "@hono/zod-openapi": "^1.6.4",
     "@octokit/types": "^18.0.0",
     "fflate": "^0.8.3",
-    "hono": "^4.13.18",
+    "hono": "^4.13.23",
     "jose": "^6.2.17",
     "octokit": "^5.0.5",
     "zod": "^4.6.7"
